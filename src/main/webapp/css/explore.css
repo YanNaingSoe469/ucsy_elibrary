@@ -1,0 +1,4 @@
+.explore-content{
+    /* height: 90vh; */
+    width: calc( 100% - var(--navertical-width) ) !important;
+}

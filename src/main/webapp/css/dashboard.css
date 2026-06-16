@@ -1,0 +1,9 @@
+.dashboard-content{
+    /* height: 90vh; */
+    width: 80% !important;
+}
+
+.bookList-content {
+
+    box-shadow: 0 0 50px rgba(0,0,0,0.4);
+}

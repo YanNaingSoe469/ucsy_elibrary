@@ -1,0 +1,29 @@
+
+.profile-title{
+
+    height: 10%;
+}
+
+.profile-content{
+    height: 600px;
+    width: calc( 100% - var(--navertical-width) ) !important;
+}
+
+.contents {
+
+    height: 100%;
+}
+
+label {
+
+    width: 150px;
+}
+
+#profile-pic {
+
+    width: 300px;
+    height: 300px;
+    border: 5px solid black;
+    border-radius: 50%;
+    object-fit: cover;
+}

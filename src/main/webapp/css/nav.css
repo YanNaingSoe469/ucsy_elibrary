@@ -1,0 +1,37 @@
+:root {
+
+    --navertical-width: 20%;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    /* font-family: 'Lilita One', cursive; */
+
+    height: 100vh;
+
+    position: relative;
+}
+
+.sidebars {
+
+    clear: both;
+}
+
+.naverticals{
+    width: var(--navertical-width) !important;
+    box-shadow: 2px 1px 50px rgba(255, 255, 255, 0.2);
+}
+
+.navhorizontals{
+
+    width: calc( 100% - var(--navertical-width) ) !important;
+}
+
+.nav-link span {
+    font-size: 20px;
+}
